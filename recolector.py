@@ -21,13 +21,13 @@ ACTIVOS = [
     "EURUSD_otc", "AUDUSD_otc", "AUDCAD_otc", "AUDCHF_otc", "GBPAUD_otc",
     "CHFJPY_otc", "EURGBP_otc", "USDCAD_otc", "EURNZD_otc", "USDCHF_otc",
     "BTCUSD_otc", "SOLUSD_otc", "TONUSD_otc", "MATICUSD_otc", "AVAXUSD_otc",
-    "NVDA_otc", "AAPL_otc", "TSLA_otc", "AMZN_otc", "V_otc",
+    "Netflix_otc", "Apple_otc", "Tesla_otc", "Amazon_otc", "FedEx_otc",
     # Divisas extra con payout de 85% o mas
     "USDZAR_otc", "ZARUSD_otc", "USDDZD_otc", "USDARS_otc", "YERUSD_otc",
     "LBPUSD_otc", "BHDCNY_otc", "AEDCNY_otc", "UAHUSD_otc", "CHFNOK_otc",
     "EURHUF_otc", "USDCNH_otc", "USDMXN_otc", "CADCHF_otc", "USDCLP_otc",
     # Acciones y cripto extra con payout de 85% o mas
-    "MCD_otc", "FB_otc", "BA_otc", "FDX_otc", "AXP_otc", "PLTR_otc",
+    "Polygon_otc", "Silver_otc", "Gold_otc", "Visa_otc", "Intel_otc", "Alibaba_otc",
     "BTCETF_otc",
 ]
 
