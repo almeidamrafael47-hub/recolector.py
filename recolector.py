@@ -84,7 +84,7 @@ def guardar_velas(activo, velas):
 
 
 async def descargar(api, activo):
-    velas = await api.get_candles(activo, PERIODO, HISTORIAL)
+    velas = await api.candles(activo, PERIODO, 300)
     return velas
 
 
