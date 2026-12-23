@@ -1,0 +1,40 @@
+
+name: recolector_velas
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recolector
+  cancel-in-progress: false
+
+jobs:
+  recolectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install BinaryOptionsToolsV2
+      - name: Correr recolector
+        env:
+          POCKET_SSID: ${{ secrets.POCKET_SSID }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python recolector.py
+      - name: Guardar datos en el repositorio
+        if: always()
+        run: |
+          git config user.name "recolector"
+          git config user.email "recolector@users.noreply.github.com"
+          git add datos_velas
+          git commit -m "velas $(date -u +%Y-%m-%dT%H:%M)" || echo "sin cambios"
+          git pull --rebase || true
+          git push || true
