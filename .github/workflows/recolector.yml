@@ -28,7 +28,7 @@ jobs:
           POCKET_SSID: ${{ secrets.POCKET_SSID }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python recolector.py
+        run: python -u recolector.py
       - name: Guardar datos en el repositorio
         if: always()
         run: |
