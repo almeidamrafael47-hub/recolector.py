@@ -11,24 +11,29 @@ from BinaryOptionsToolsV2.pocketoption import PocketOptionAsync
 SSID = os.environ.get("POCKET_SSID", "")
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
-CARPETA = "datos_velas"
+CARPETA = "datos_reales"
 PERIODO = 60            # velas de 1 minuto
 HISTORIAL = 60 * 60 * 6 # pide las ultimas 6 horas en cada ronda
 DURACION_MIN = 330      # corre unos 5.5 horas y termina antes del limite de GitHub
 PAUSA_ENTRE_PARES = 2   # segundos
 
 ACTIVOS = [
-    "EURUSD_otc", "AUDUSD_otc", "AUDCAD_otc", "AUDCHF_otc", "GBPAUD_otc",
-    "CHFJPY_otc", "EURGBP_otc", "USDCAD_otc", "EURNZD_otc", "USDCHF_otc",
-    "BTCUSD_otc", "SOLUSD_otc", "TONUSD_otc", "MATICUSD_otc", "AVAXUSD_otc",
-    "Netflix_otc", "Apple_otc", "Tesla_otc", "Amazon_otc", "FedEx_otc",
-    # Divisas extra con payout de 85% o mas
-    "USDZAR_otc", "ZARUSD_otc", "USDDZD_otc", "USDARS_otc", "YERUSD_otc",
-    "LBPUSD_otc", "BHDCNY_otc", "AEDCNY_otc", "UAHUSD_otc", "CHFNOK_otc",
-    "EURHUF_otc", "USDCNH_otc", "USDMXN_otc", "CADCHF_otc", "USDCLP_otc",
-    # Acciones y cripto extra con payout de 85% o mas
-    "Polygon_otc", "Silver_otc", "Gold_otc", "Visa_otc", "Intel_otc", "Alibaba_otc",
-    "BTCETF_otc",
+    # Divisas
+    "EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCAD", "USDCHF", "EURJPY", "GBPJPY",
+    "AUDJPY", "CADJPY", "CHFJPY", "EURGBP", "EURAUD", "EURCAD", "EURCHF", "GBPAUD",
+    "GBPCAD", "GBPCHF", "AUDCAD", "AUDCHF", "CADCHF",
+    # Empresas
+    "#AAPL", "#AXP", "#BA", "#CSCO", "#FB", "#INTC", "#JNJ", "#JPM", "#MCD",
+    "#MSFT", "#PFE", "#TSLA", "#XOM", "BABA", "CITI", "NFLX",
+    # Indices
+    "100GBP", "AEX25", "AUS200", "CAC40", "D30EUR", "DJI30", "E35EUR", "E50EUR",
+    "F40EUR", "H33HKD", "JPN225", "NASUSD", "SMI20", "SP500",
+    # Materias primas
+    "XAUUSD", "XAUEUR", "XAGUSD", "XAGEUR", "XPTUSD", "XPDUSD", "XNGUSD",
+    "UKBrent", "USCrude",
+    # Cripto
+    "BTCUSD", "BTCGBP", "BTCJPY", "ETHUSD", "DASH_USD", "LNKUSD", "BCHEUR",
+    "BCHGBP", "BCHJPY",
 ]
 
 CAMPOS = ["time", "open", "high", "low", "close"]
