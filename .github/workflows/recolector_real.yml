@@ -1,5 +1,5 @@
 
-name: recolector_velas
+name: recolector_velas_real
 
 on:
   schedule:
